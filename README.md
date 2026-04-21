@@ -1,6 +1,6 @@
-# React App
+# Gestor de Matriculas
 
-A React + TypeScript + Tailwind CSS project built with Vite.
+Una mini-app extremadamente simple y "barebones" construida usando React , TypeScript y Tailwind CSS, ensamblada con Vite
 
 ## Stack
 
@@ -9,46 +9,46 @@ A React + TypeScript + Tailwind CSS project built with Vite.
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Vite](https://vitejs.dev/)
 
-## Getting Started
+## Inicialmente
 
-### Install dependencies
+### Instalacion de Dependencias
 
 ```bash
 npm install
 ```
 
-### Set up environment variables
+### Set up de las varaibles de entorno
 
 ```bash
 cp .env.example .env
 ```
 
-### Start the development server
+### Arrancado del servidor del desarrollo
 
 ```bash
 npm run dev
 ```
 
-App will be running at `http://localhost:5173`
+Va a ser ejecutada en la direccion  `http://localhost:5173`
 
-### Build for production
+### El "build" previo a la produccion
 
 ```bash
 npm run build
 ```
 
-## Project Structure
+## La estructura de carpetas
 
-```
+```ts
 react/
 ├── src/
-│   ├── components/    # Reusable React components
-│   ├── hooks/         # Custom React hooks
-│   ├── assets/        # Images, fonts, static files
-│   ├── styles/        # Global CSS / Tailwind entry
-│   ├── App.tsx        # Root component
-│   └── main.tsx       # Entry point
-├── docs/              # Project documentation
+│   ├── components/    # Componentes React reutilizables
+│   ├── hooks/         # React hooks personalizados
+│   ├── assets/        # Archivos estaticos
+│   ├── styles/        # CSS / Tailwind 
+│   ├── App.tsx        # Root 
+│   └── main.tsx       # Entrada del input
+├── docs/              # Documentacion
 ├── index.html
 ├── package.json
 ├── tailwind.config.js
@@ -58,7 +58,7 @@ react/
 
 ## Connecting to the Express Backend
 
-The Vite dev server includes a built-in proxy. To enable it, uncomment the proxy section in `vite.config.ts`:
+Vite incluye  un "built-in proxy".
 
 ```ts
 proxy: {
@@ -66,4 +66,4 @@ proxy: {
 }
 ```
 
-This forwards any `/api/*` requests from the frontend to your Express server during development — no CORS issues.
+Este proxy redirige cualquier   `/api/*` request desde el front-end al backedn provisto por express durante el desarrollo, se evita los problemas derivados de las "cross-origin" requests.
